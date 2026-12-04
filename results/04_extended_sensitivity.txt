@@ -1,0 +1,16 @@
+(A) House-only scenario, N=100000, seed=42. Funding ratio = pre-liquidation portfolio / inflated target (NPR 36,035,374).
+model                        p1     p5    p10    p50    p95 |  P(ratio<0.5)  P(success)
+independent Gaussian      0.594  0.679  0.730  0.945  1.331 |         0.07%      39.36%
+correlated Gaussian       0.503  0.597  0.657  0.928  1.469 |         0.93%      39.47%
+Student-t (df=5)          0.585  0.678  0.730  0.947  1.330 |         0.15%      39.43%
+
+(B) Two-goal scenario, N=100000, seed=42 (House Purchase funding ratio after education goal paid; also education success).
+independent Gaussian      0.309  0.365  0.400  0.554  0.845 |        34.49%       1.11%   (education success 99.99%)
+correlated Gaussian       0.255  0.312  0.351  0.540  0.952 |        41.09%       3.74%   (education success 99.70%)
+Student-t (df=5)          0.304  0.365  0.402  0.555  0.844 |        33.89%       1.15%   (education success 99.94%)
+
+(C) Robustness over 10 independent seeds (house-only, N=100000 each): mean (SD across seeds)
+model                                 p5              p1      P(ratio<0.5) %      P(success) %
+independent Gaussian       0.678 (0.001)   0.593 (0.001)       0.069 (0.010)    39.357 (0.122)
+correlated Gaussian        0.598 (0.001)   0.501 (0.001)       0.970 (0.029)    39.368 (0.190)
+Student-t (df=5)           0.677 (0.000)   0.585 (0.002)       0.148 (0.009)    39.399 (0.187)

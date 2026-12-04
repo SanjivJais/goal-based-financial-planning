@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying preprint."
+title: "A Reproducible Monte Carlo Framework for Goal-Based Financial Planning with Sequential Goal Liquidation"
+authors:
+  - family-names: "JAISWAL"
+    given-names: "SANJIV"
+    orcid: "https://orcid.org/0009-0004-6244-3277"
+repository-code: "https://github.com/SanjivJais/goal-based-financial-planning"
+license: MIT
+# After arXiv posting, add:  
+# identifiers: 
+#   - type: other, 
+    # value: "arXiv:XXXX.XXXXX"

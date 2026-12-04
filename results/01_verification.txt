@@ -1,0 +1,8 @@
+TEST 1 zero-vol: max |engine - closed form| = 0.0042 NPR (rounding to 2dp); p5-p95 spread = 0.0000
+TEST 2 loop vs vectorized (N=20000, independent seeds):
+   Child Education Fund: loop=99.99%  vectorized=99.99%
+   House Purchase: loop=1.24%  vectorized=1.22%
+   final median wealth: loop=19,764,619 vectorized=19,820,783 (diff 0.28%)
+TEST 3 run_simulation == simulate_baseline under same seed: True
+TEST 4 same seed -> identical output: True
+TEST 5 Box-Muller (n=2e6): mean=-0.0006 std=1.0005 excess kurtosis=+0.0071

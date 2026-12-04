@@ -1,0 +1,7 @@
+Machine: Intel64 Family 6 Model 140 Stepping 1, GenuineIntel | Python 3.13.2
+      N   H |  loop (s) | vectorized (s) | speedup
+   1000  22 |     0.049 |         0.0031 |  15.9x
+   5000  22 |     0.235 |         0.0178 |  13.2x
+  15000  22 |     0.738 |         0.0555 |  13.3x
+  15000  40 |     1.367 |         0.1192 |  11.5x
+  50000  40 |     4.071 |         1.0037 |   4.1x
