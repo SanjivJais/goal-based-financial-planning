@@ -1,7 +1,7 @@
 # Reproducible Monte Carlo Framework for Goal-Based Financial Planning
 
-[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25007146.svg)](https://doi.org/10.5281/zenodo.25007146.svg)
-[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24978478)](https://doi.org/10.5281/zenodo.24978478)
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25007146.svg)](https://doi.org/10.5281/zenodo.25007146)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24978478.svg)](https://doi.org/10.5281/zenodo.24978478)
 
 Code accompanying the preprint **"A Reproducible Monte Carlo Framework for Probabilistic Goal-Based Financial
 Planning with Sequential Goal Liquidation"**.
